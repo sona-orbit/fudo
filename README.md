@@ -2,7 +2,7 @@
 
 Fudo is an iPhone app for a daily steadiness practice. Hold the little flame and sit for a few minutes, noticing when you drift and coming back, or practice while you walk, wash the dishes or commute. It is for people who want a small, quiet daily moment without streaks, leaderboards or numbers chasing them. Pay once: no subscription, no ads, no account.
 
-[Website (English)](https://sona-orbit.github.io/fudo/en/) · [How to use](https://sona-orbit.github.io/fudo/en/guide/) · [Support](https://sona-orbit.github.io/fudo/en/support/) · [Privacy](https://sona-orbit.github.io/fudo/en/privacy/)
+[Website (English)](https://sonaorbit.app/fudo/en/) · [How to use](https://sonaorbit.app/fudo/en/guide/) · [Support](https://sonaorbit.app/fudo/en/support/) · [Privacy](https://sonaorbit.app/fudo/en/privacy/)
 
 ## Features
 
@@ -17,7 +17,7 @@ Fudo is an iPhone app for a daily steadiness practice. Hold the little flame and
 
 ## About this repository
 
-- Source of the Fudo website, live at https://sona-orbit.github.io/fudo/
+- Source of the Fudo website, live at https://sonaorbit.app/fudo/
 - Ten languages: Traditional Chinese (default), Simplified Chinese, English, Japanese, Korean, Spanish, German, French, Brazilian Portuguese, Vietnamese. Each has a home page, `guide/`, `support/` and `privacy/`.
 - Plain static HTML and CSS. No build step is needed to host it. This repository holds generated files; please don't edit them by hand.
 - Published by Sona Orbit.
